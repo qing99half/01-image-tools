@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "toolbox-image-tools"
+version = "0.1.0"
+description = "Local image conversion, compression and composition tools"
+requires-python = ">=3.12"
+dependencies = ["Pillow>=12,<13"]
+
+[project.scripts]
+image-tools = "image_tools.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
